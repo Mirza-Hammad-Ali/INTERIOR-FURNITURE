@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { FiHeart } from "react-icons/fi";
 
@@ -53,11 +52,7 @@ const products = [
 function BestSellers() {
   const { addToCart } = useCart();
 
-  const {
-    addToWishlist,
-    removeFromWishlist,
-    isInWishlist,
-  } = useWishlist();
+  const { addToWishlist, removeFromWishlist, isInWishlist } = useWishlist();
 
   function handleWishlist(product) {
     if (isInWishlist(product.id)) {
@@ -72,15 +67,11 @@ function BestSellers() {
       <div className="best-sellers-container">
         <div className="best-sellers-heading">
           <div>
-            <span className="best-sellers-subtitle">
-              CUSTOMER FAVOURITES
-            </span>
+            <span className="best-sellers-subtitle">CUSTOMER FAVOURITES</span>
 
             <h2>Our Best Sellers</h2>
 
-            <p>
-              Discover the furniture pieces our customers love the most.
-            </p>
+            <p>Discover the furniture pieces our customers love the most.</p>
           </div>
 
           <Link to="/shop" className="best-sellers-view-all">
@@ -99,9 +90,7 @@ function BestSellers() {
                     <img src={product.image} alt={product.name} />
                   </Link>
 
-                  <span className="best-seller-badge">
-                    {product.badge}
-                  </span>
+                  <span className="best-seller-badge">{product.badge}</span>
 
                   {/* Wishlist Button */}
                   <button
@@ -112,13 +101,9 @@ function BestSellers() {
                         ? `Remove ${product.name} from wishlist`
                         : `Add ${product.name} to wishlist`
                     }
-                    title={
-                      saved ? "Remove from Wishlist" : "Add to Wishlist"
-                    }
+                    title={saved ? "Remove from Wishlist" : "Add to Wishlist"}
                     className={`absolute top-3 right-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md transition-all duration-300 hover:bg-[#514b40] hover:text-white ${
-                      saved
-                        ? "text-red-600"
-                        : "text-[#514b40]"
+                      saved ? "text-red-600" : "text-[#514b40]"
                     }`}
                   >
                     <FiHeart
