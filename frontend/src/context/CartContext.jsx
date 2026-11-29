@@ -1,10 +1,4 @@
-
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-} from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 
 const CartContext = createContext();
 
@@ -41,14 +35,14 @@ export function CartProvider({ children }) {
       const existingItem = currentItems.find(
         (item) =>
           item.id === product.id &&
-          JSON.stringify(item.selectedOptions || {}) === variantKey
+          JSON.stringify(item.selectedOptions || {}) === variantKey,
       );
 
       if (existingItem) {
         return currentItems.map((item) =>
           item.cartItemId === existingItem.cartItemId
             ? { ...item, quantity: item.quantity + quantity }
-            : item
+            : item,
         );
       }
 
@@ -73,16 +67,16 @@ export function CartProvider({ children }) {
       currentItems.map((item) =>
         (item.cartItemId || item.id) === cartItemId
           ? { ...item, quantity }
-          : item
-      )
+          : item,
+      ),
     );
   }
 
   function removeFromCart(cartItemId) {
     setCartItems((currentItems) =>
       currentItems.filter(
-        (item) => (item.cartItemId || item.id) !== cartItemId
-      )
+        (item) => (item.cartItemId || item.id) !== cartItemId,
+      ),
     );
   }
 
@@ -90,10 +84,7 @@ export function CartProvider({ children }) {
     setCartItems([]);
   }
 
-  const cartCount = cartItems.reduce(
-    (total, item) => total + item.quantity,
-    0
-  );
+  const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
 
   return (
     <CartContext.Provider
