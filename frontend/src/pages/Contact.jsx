@@ -59,20 +59,18 @@ function Contact() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-[#777064]">
-              Have a question about our furniture or your order?
-              Get in touch with our team. We'd love to hear from you.
+              Have a question about our furniture or your order? Get in touch
+              with our team. We'd love to hear from you.
             </p>
           </div>
 
           <div className="grid gap-10 lg:grid-cols-2">
             <div className="bg-[#514b40] p-8 text-white sm:p-10">
-              <h2 className="font-serif text-3xl">
-                Get In Touch
-              </h2>
+              <h2 className="font-serif text-3xl">Get In Touch</h2>
 
               <p className="mt-4 text-sm leading-7 text-white/70">
-                Our team is always happy to help you find the perfect
-                furniture for your home.
+                Our team is always happy to help you find the perfect furniture
+                for your home.
               </p>
 
               <div className="mt-10 space-y-8">
@@ -80,9 +78,7 @@ function Contact() {
                   <FiMapPin className="mt-1 shrink-0 text-xl text-[#d4b68d]" />
                   <div>
                     <h3 className="font-medium">Our Location</h3>
-                    <p className="mt-2 text-sm text-white/70">
-                      United Kingdom
-                    </p>
+                    <p className="mt-2 text-sm text-white/70">United Kingdom</p>
                   </div>
                 </div>
 
