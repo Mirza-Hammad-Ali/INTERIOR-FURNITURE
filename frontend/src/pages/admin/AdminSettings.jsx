@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   FiSave,
@@ -51,9 +50,7 @@ function AdminSettings() {
     <div className="space-y-7">
       {/* Heading */}
       <div>
-        <h2 className="font-serif text-2xl text-[#29251F]">
-          Store Settings
-        </h2>
+        <h2 className="font-serif text-2xl text-[#29251F]">Store Settings</h2>
         <p className="mt-1 text-sm text-[#82796D]">
           Manage your store information and preferences.
         </p>
@@ -159,9 +156,7 @@ function AdminSettings() {
             </div>
 
             <div>
-              <label className="text-sm font-medium text-[#514B40]">
-                City
-              </label>
+              <label className="text-sm font-medium text-[#514B40]">City</label>
               <input
                 type="text"
                 name="city"
@@ -239,9 +234,7 @@ function AdminSettings() {
                 onChange={handleChange}
                 className={inputClass}
               >
-                <option value="United Kingdom Only">
-                  United Kingdom Only
-                </option>
+                <option value="United Kingdom Only">United Kingdom Only</option>
               </select>
             </div>
           </div>
