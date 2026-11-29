@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import "./FeaturedCategories.css";
 
@@ -59,9 +58,7 @@ function FeaturedCategories() {
     <section className="featured-categories" id="categories">
       <div className="categories-container">
         <div className="categories-heading">
-          <span className="categories-eyebrow">
-            EXPLORE OUR COLLECTION
-          </span>
+          <span className="categories-eyebrow">EXPLORE OUR COLLECTION</span>
 
           <h2>
             Find Your Perfect
@@ -69,8 +66,8 @@ function FeaturedCategories() {
           </h2>
 
           <p>
-            Thoughtfully designed furniture to make
-            every space feel beautifully yours.
+            Thoughtfully designed furniture to make every space feel beautifully
+            yours.
           </p>
         </div>
 
@@ -98,9 +95,7 @@ function FeaturedCategories() {
                   <p>{category.description}</p>
                 </div>
 
-                <span className="category-number">
-                  0{category.id}
-                </span>
+                <span className="category-number">0{category.id}</span>
               </div>
             </Link>
           ))}
