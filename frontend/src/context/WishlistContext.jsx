@@ -1,4 +1,3 @@
-
 import { createContext, useContext, useEffect, useState } from "react";
 
 const WishlistContext = createContext();
@@ -14,17 +13,12 @@ export function WishlistProvider({ children }) {
   });
 
   useEffect(() => {
-    localStorage.setItem(
-      "furniture-wishlist",
-      JSON.stringify(wishlistItems)
-    );
+    localStorage.setItem("furniture-wishlist", JSON.stringify(wishlistItems));
   }, [wishlistItems]);
 
   function addToWishlist(product) {
     setWishlistItems((currentItems) => {
-      const alreadyExists = currentItems.some(
-        (item) => item.id === product.id
-      );
+      const alreadyExists = currentItems.some((item) => item.id === product.id);
 
       if (alreadyExists) return currentItems;
 
@@ -34,7 +28,7 @@ export function WishlistProvider({ children }) {
 
   function removeFromWishlist(productId) {
     setWishlistItems((currentItems) =>
-      currentItems.filter((item) => item.id !== productId)
+      currentItems.filter((item) => item.id !== productId),
     );
   }
 
