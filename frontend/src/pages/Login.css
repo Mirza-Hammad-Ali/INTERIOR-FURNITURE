@@ -1,4 +1,3 @@
-
 .login-page {
   width: 100%;
   min-height: 650px;
@@ -23,7 +22,7 @@
   text-align: center;
 }
 
-.login-heading > span {
+.login-heading>span {
   color: #a17c50;
   font-size: 10px;
   font-weight: 600;
@@ -50,7 +49,7 @@
   flex-direction: column;
 }
 
-.login-form > label {
+.login-form>label {
   margin-bottom: 9px;
   color: #514b40;
   font-size: 12px;
@@ -116,13 +115,13 @@
   accent-color: #a17c50;
 }
 
-.login-options > a {
+.login-options>a {
   color: #a17c50;
   font-size: 11px;
   text-decoration: none;
 }
 
-.login-options > a:hover {
+.login-options>a:hover {
   text-decoration: underline;
 }
 
