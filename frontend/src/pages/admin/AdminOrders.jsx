@@ -1,12 +1,5 @@
-
 import { useMemo, useState } from "react";
-import {
-  FiSearch,
-  FiEye,
-  FiFilter,
-  FiShoppingBag,
-  FiX,
-} from "react-icons/fi";
+import { FiSearch, FiEye, FiFilter, FiShoppingBag, FiX } from "react-icons/fi";
 
 const initialOrders = [
   {
@@ -108,14 +101,12 @@ function AdminOrders() {
   const updateStatus = (id, status) => {
     setOrders((previousOrders) =>
       previousOrders.map((order) =>
-        order.id === id ? { ...order, status } : order
-      )
+        order.id === id ? { ...order, status } : order,
+      ),
     );
 
     setSelectedOrder((previousOrder) =>
-      previousOrder?.id === id
-        ? { ...previousOrder, status }
-        : previousOrder
+      previousOrder?.id === id ? { ...previousOrder, status } : previousOrder,
     );
   };
 
@@ -213,9 +204,7 @@ function AdminOrders() {
       {/* Orders Table */}
       <div className="overflow-hidden border border-[#e9e3d9] bg-white">
         <div className="border-b border-[#e9e3d9] px-5 py-5">
-          <h3 className="font-serif text-xl text-[#29251f]">
-            All Orders
-          </h3>
+          <h3 className="font-serif text-xl text-[#29251f]">All Orders</h3>
           <p className="mt-1 text-xs text-[#999084]">
             Showing {filteredOrders.length} orders
           </p>
@@ -249,18 +238,12 @@ function AdminOrders() {
                     <p className="font-medium text-[#514b40]">
                       {order.customer}
                     </p>
-                    <p className="mt-1 text-xs text-[#999084]">
-                      {order.email}
-                    </p>
+                    <p className="mt-1 text-xs text-[#999084]">{order.email}</p>
                   </td>
 
-                  <td className="px-5 py-4 text-[#777064]">
-                    {order.product}
-                  </td>
+                  <td className="px-5 py-4 text-[#777064]">{order.product}</td>
 
-                  <td className="px-5 py-4 text-[#777064]">
-                    {order.date}
-                  </td>
+                  <td className="px-5 py-4 text-[#777064]">{order.date}</td>
 
                   <td className="px-5 py-4 font-medium text-[#514b40]">
                     £{order.amount.toFixed(2)}
@@ -269,7 +252,7 @@ function AdminOrders() {
                   <td className="px-5 py-4">
                     <span
                       className={`inline-block px-3 py-1 text-xs ${statusStyle(
-                        order.status
+                        order.status,
                       )}`}
                     >
                       {order.status}
@@ -360,9 +343,7 @@ function AdminOrders() {
               </div>
 
               <div className="border-t border-[#e9e3d9] pt-5">
-                <p className="mb-2 text-xs text-[#999084]">
-                  DELIVERY ADDRESS
-                </p>
+                <p className="mb-2 text-xs text-[#999084]">DELIVERY ADDRESS</p>
                 <p className="text-sm text-[#514b40]">
                   {selectedOrder.address}
                 </p>
