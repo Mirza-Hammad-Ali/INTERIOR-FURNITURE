@@ -1,4 +1,3 @@
-
 import AnnouncementBar from "../components/common/AnnouncementBar";
 import Footer from "../components/common/Footer";
 import Navbar from "../components/common/Navbar";
@@ -18,16 +17,15 @@ function Home() {
       <Navbar />
       <main>
         <Hero />
-        <FeaturedCategories/>
-        <BestSellers/>
-        <PromoBanner/>
-        <NewArrivals/>
-        <WhyChooseUs/>
-        <Testimonials/>
-        <Newsletter/>
-        
+        <FeaturedCategories />
+        <BestSellers />
+        <PromoBanner />
+        <NewArrivals />
+        <WhyChooseUs />
+        <Testimonials />
+        <Newsletter />
       </main>
-      <Footer/>
+      <Footer />
     </>
   );
 }
