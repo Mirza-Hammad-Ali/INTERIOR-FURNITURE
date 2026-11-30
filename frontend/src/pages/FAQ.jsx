@@ -220,7 +220,6 @@ function FAQ() {
           </div>
         </section>
       </main>
-
       <Footer />
     </>
   );

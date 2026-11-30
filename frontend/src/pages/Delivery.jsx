@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import {
   FiArrowLeft,
@@ -56,8 +55,8 @@ function Delivery() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/70">
-          Everything you need to know about receiving your furniture
-          from INTERIOR FURNITURE UK.
+          Everything you need to know about receiving your furniture from
+          INTERIOR FURNITURE UK.
         </p>
       </section>
 
@@ -74,10 +73,7 @@ function Delivery() {
 
           <div className="grid gap-6 sm:grid-cols-2">
             {deliveryFeatures.map((feature, index) => (
-              <div
-                key={index}
-                className="border border-[#e9e3d9] bg-white p-8"
-              >
+              <div key={index} className="border border-[#e9e3d9] bg-white p-8">
                 <div className="flex h-14 w-14 items-center justify-center bg-[#f2eee6] text-[#a17c50]">
                   {feature.icon}
                 </div>
@@ -105,8 +101,8 @@ function Delivery() {
                   1. Place Your Order
                 </h3>
                 <p className="mt-2 text-sm leading-7 text-[#777064]">
-                  Select your furniture, add it to your cart and provide
-                  your delivery details during checkout.
+                  Select your furniture, add it to your cart and provide your
+                  delivery details during checkout.
                 </p>
               </div>
 
@@ -115,8 +111,8 @@ function Delivery() {
                   2. Order Confirmation
                 </h3>
                 <p className="mt-2 text-sm leading-7 text-[#777064]">
-                  Our team can confirm order details and discuss
-                  delivery arrangements with you.
+                  Our team can confirm order details and discuss delivery
+                  arrangements with you.
                 </p>
               </div>
 
@@ -125,8 +121,8 @@ function Delivery() {
                   3. Delivery Arrangement
                 </h3>
                 <p className="mt-2 text-sm leading-7 text-[#777064]">
-                  Delivery availability, estimated dates and any
-                  applicable charges will be confirmed before dispatch.
+                  Delivery availability, estimated dates and any applicable
+                  charges will be confirmed before dispatch.
                 </p>
               </div>
 
@@ -135,8 +131,8 @@ function Delivery() {
                   4. Receive Your Furniture
                 </h3>
                 <p className="mt-2 text-sm leading-7 text-[#777064]">
-                  Make sure someone is available at the agreed delivery
-                  address to receive your order.
+                  Make sure someone is available at the agreed delivery address
+                  to receive your order.
                 </p>
               </div>
             </div>
@@ -149,10 +145,20 @@ function Delivery() {
             </h2>
 
             <ul className="mt-5 space-y-3 text-sm leading-7 text-[#777064]">
-              <li>• Please provide a complete and accurate delivery address.</li>
-              <li>• Delivery availability and estimated timings require confirmation.</li>
-              <li>• Any applicable delivery charges will be communicated before dispatch.</li>
-              <li>• Please contact us if your delivery details need to be changed.</li>
+              <li>
+                • Please provide a complete and accurate delivery address.
+              </li>
+              <li>
+                • Delivery availability and estimated timings require
+                confirmation.
+              </li>
+              <li>
+                • Any applicable delivery charges will be communicated before
+                dispatch.
+              </li>
+              <li>
+                • Please contact us if your delivery details need to be changed.
+              </li>
             </ul>
           </div>
 
