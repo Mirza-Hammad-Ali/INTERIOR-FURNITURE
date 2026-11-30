@@ -1,4 +1,3 @@
-
 import { useMemo, useState } from "react";
 import {
   FiPlus,
@@ -90,10 +89,8 @@ function AdminProducts() {
     if (editingId !== null) {
       setProducts((current) =>
         current.map((product) =>
-          product.id === editingId
-            ? { ...product, ...productData }
-            : product
-        )
+          product.id === editingId ? { ...product, ...productData } : product,
+        ),
       );
     } else {
       const newProduct = {
@@ -111,13 +108,11 @@ function AdminProducts() {
 
   const handleDelete = (id) => {
     const confirmDelete = window.confirm(
-      "Are you sure you want to delete this product?"
+      "Are you sure you want to delete this product?",
     );
 
     if (confirmDelete) {
-      setProducts((current) =>
-        current.filter((product) => product.id !== id)
-      );
+      setProducts((current) => current.filter((product) => product.id !== id));
     }
   };
 
@@ -202,9 +197,7 @@ function AdminProducts() {
       {/* Products Table */}
       <div className="overflow-hidden border border-[#e9e3d9] bg-white">
         <div className="border-b border-[#e9e3d9] px-5 py-5 sm:px-6">
-          <h2 className="font-serif text-xl text-[#29251f]">
-            All Products
-          </h2>
+          <h2 className="font-serif text-xl text-[#29251f]">All Products</h2>
           <p className="mt-1 text-xs text-[#999084]">
             View and manage your store collection.
           </p>
@@ -297,9 +290,7 @@ function AdminProducts() {
           {filteredProducts.length === 0 && (
             <div className="px-5 py-16 text-center">
               <FiPackage className="mx-auto text-[#a17c50]" size={35} />
-              <p className="mt-4 text-sm text-[#777064]">
-                No products found.
-              </p>
+              <p className="mt-4 text-sm text-[#777064]">No products found.</p>
             </div>
           )}
         </div>
