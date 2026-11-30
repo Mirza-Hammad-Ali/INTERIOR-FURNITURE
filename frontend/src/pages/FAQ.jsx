@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -114,8 +113,8 @@ function FAQ() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-[#e4dfd6]">
-              Find answers to common questions about orders, payments,
-              delivery, returns and our furniture collection.
+              Find answers to common questions about orders, payments, delivery,
+              returns and our furniture collection.
             </p>
           </div>
         </section>
