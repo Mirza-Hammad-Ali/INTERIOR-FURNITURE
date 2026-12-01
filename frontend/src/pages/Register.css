@@ -1,4 +1,3 @@
-
 .register-page {
   width: 100%;
   min-height: 700px;
@@ -23,7 +22,7 @@
   text-align: center;
 }
 
-.register-heading > span {
+.register-heading>span {
   color: #a17c50;
   font-size: 10px;
   font-weight: 600;
@@ -50,7 +49,7 @@
   flex-direction: column;
 }
 
-.register-form > label {
+.register-form>label {
   margin-bottom: 8px;
   color: #514b40;
   font-size: 12px;
