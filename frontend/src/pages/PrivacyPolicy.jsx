@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { FiArrowLeft, FiShield } from "react-icons/fi";
 
@@ -22,8 +21,8 @@ function PrivacyPolicy() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/70">
-          Your privacy matters to us. Learn how INTERIOR FURNITURE UK
-          handles your personal information.
+          Your privacy matters to us. Learn how INTERIOR FURNITURE UK handles
+          your personal information.
         </p>
       </section>
 
@@ -40,9 +39,9 @@ function PrivacyPolicy() {
           <div className="border border-[#e9e3d9] bg-white p-6 sm:p-10">
             <p className="text-sm leading-8 text-[#777064]">
               At INTERIOR FURNITURE UK, we respect your privacy and are
-              committed to protecting your personal information. This
-              Privacy Policy explains what information may be collected
-              when you use our website and how it may be used.
+              committed to protecting your personal information. This Privacy
+              Policy explains what information may be collected when you use our
+              website and how it may be used.
             </p>
 
             <div className="mt-10 space-y-9">
@@ -51,9 +50,9 @@ function PrivacyPolicy() {
                   1. Information We Collect
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  When you use our website, we may collect information
-                  such as your name, email address, phone number, delivery
-                  address and order details when you provide them.
+                  When you use our website, we may collect information such as
+                  your name, email address, phone number, delivery address and
+                  order details when you provide them.
                 </p>
               </div>
 
@@ -63,8 +62,8 @@ function PrivacyPolicy() {
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
                   Your information may be used to process orders, arrange
-                  deliveries, respond to enquiries, provide customer
-                  support and improve our website and services.
+                  deliveries, respond to enquiries, provide customer support and
+                  improve our website and services.
                 </p>
               </div>
 
@@ -75,8 +74,8 @@ function PrivacyPolicy() {
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
                   We do not intend to sell your personal information.
                   Information may be shared with service providers where
-                  necessary to operate our services, fulfil orders or
-                  comply with legal obligations.
+                  necessary to operate our services, fulfil orders or comply
+                  with legal obligations.
                 </p>
               </div>
 
@@ -85,9 +84,9 @@ function PrivacyPolicy() {
                   4. Cookies
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Our website may use cookies or similar technologies
-                  to support website functionality and understand how
-                  visitors use our services.
+                  Our website may use cookies or similar technologies to support
+                  website functionality and understand how visitors use our
+                  services.
                 </p>
               </div>
 
@@ -97,8 +96,8 @@ function PrivacyPolicy() {
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
                   We aim to use appropriate security measures to protect
-                  personal information. However, no online system can
-                  guarantee absolute security.
+                  personal information. However, no online system can guarantee
+                  absolute security.
                 </p>
               </div>
 
@@ -107,10 +106,10 @@ function PrivacyPolicy() {
                   6. Your Privacy Rights
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Depending on applicable law, you may have rights to
-                  access, correct, delete or restrict the use of your
-                  personal information. You may contact us to make a
-                  privacy-related request.
+                  Depending on applicable law, you may have rights to access,
+                  correct, delete or restrict the use of your personal
+                  information. You may contact us to make a privacy-related
+                  request.
                 </p>
               </div>
 
@@ -119,8 +118,8 @@ function PrivacyPolicy() {
                   7. Contact Us
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  If you have questions about this Privacy Policy or
-                  your personal information, please contact our team.
+                  If you have questions about this Privacy Policy or your
+                  personal information, please contact our team.
                 </p>
 
                 <Link
@@ -134,10 +133,10 @@ function PrivacyPolicy() {
 
             <div className="mt-12 border-t border-[#e9e3d9] pt-6">
               <p className="text-xs leading-6 text-[#999084]">
-                This is an initial website policy template. It should
-                be reviewed and adapted to your actual business practices
-                and applicable UK data protection requirements before
-                the website goes live.
+                This is an initial website policy template. It should be
+                reviewed and adapted to your actual business practices and
+                applicable UK data protection requirements before the website
+                goes live.
               </p>
             </div>
           </div>
