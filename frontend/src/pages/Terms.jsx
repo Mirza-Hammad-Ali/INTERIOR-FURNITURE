@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { FiArrowLeft, FiFileText } from "react-icons/fi";
 
@@ -22,7 +21,8 @@ function Terms() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/70">
-          Please read these terms before using the INTERIOR FURNITURE UK website.
+          Please read these terms before using the INTERIOR FURNITURE UK
+          website.
         </p>
       </section>
 
@@ -38,9 +38,9 @@ function Terms() {
 
           <div className="border border-[#e9e3d9] bg-white p-6 sm:p-10">
             <p className="text-sm leading-8 text-[#777064]">
-              Welcome to INTERIOR FURNITURE UK. By accessing or using
-              our website, you agree to these Terms & Conditions.
-              Please read them carefully before placing an order.
+              Welcome to INTERIOR FURNITURE UK. By accessing or using our
+              website, you agree to these Terms & Conditions. Please read them
+              carefully before placing an order.
             </p>
 
             <div className="mt-10 space-y-9">
@@ -49,9 +49,9 @@ function Terms() {
                   1. Website Use
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  You agree to use this website lawfully and not to
-                  interfere with its operation, security or availability.
-                  You must provide accurate information when using our services.
+                  You agree to use this website lawfully and not to interfere
+                  with its operation, security or availability. You must provide
+                  accurate information when using our services.
                 </p>
               </div>
 
@@ -60,10 +60,10 @@ function Terms() {
                   2. Products & Pricing
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  We aim to display accurate product descriptions,
-                  photographs and prices. Product colours and appearance
-                  may vary slightly depending on screens and lighting.
-                  Prices are displayed in British Pounds (£).
+                  We aim to display accurate product descriptions, photographs
+                  and prices. Product colours and appearance may vary slightly
+                  depending on screens and lighting. Prices are displayed in
+                  British Pounds (£).
                 </p>
               </div>
 
@@ -72,10 +72,9 @@ function Terms() {
                   3. Orders
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  When placing an order, you must provide complete and
-                  accurate contact and delivery details. An order request
-                  is subject to acceptance and availability confirmation
-                  by the business.
+                  When placing an order, you must provide complete and accurate
+                  contact and delivery details. An order request is subject to
+                  acceptance and availability confirmation by the business.
                 </p>
               </div>
 
@@ -84,9 +83,9 @@ function Terms() {
                   4. Payment
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Cash on Delivery is the payment method currently
-                  presented on our website. Payment arrangements may
-                  be updated as our services develop.
+                  Cash on Delivery is the payment method currently presented on
+                  our website. Payment arrangements may be updated as our
+                  services develop.
                 </p>
               </div>
 
@@ -95,9 +94,9 @@ function Terms() {
                   5. Delivery
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Delivery availability, estimated times and any
-                  applicable charges will be communicated during the
-                  ordering process or confirmed by our team.
+                  Delivery availability, estimated times and any applicable
+                  charges will be communicated during the ordering process or
+                  confirmed by our team.
                 </p>
               </div>
 
@@ -106,9 +105,9 @@ function Terms() {
                   6. Returns & Refunds
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Returns, cancellations and refunds are subject to
-                  applicable consumer law and our returns policy.
-                  Nothing in these terms limits your statutory rights.
+                  Returns, cancellations and refunds are subject to applicable
+                  consumer law and our returns policy. Nothing in these terms
+                  limits your statutory rights.
                 </p>
                 <Link
                   to="/returns"
@@ -123,10 +122,9 @@ function Terms() {
                   7. Intellectual Property
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  Website content, branding, text, graphics and other
-                  materials may be protected by intellectual property
-                  laws. They must not be copied or used commercially
-                  without appropriate permission.
+                  Website content, branding, text, graphics and other materials
+                  may be protected by intellectual property laws. They must not
+                  be copied or used commercially without appropriate permission.
                 </p>
               </div>
 
@@ -135,9 +133,9 @@ function Terms() {
                   8. Changes to These Terms
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  We may update these Terms & Conditions when our
-                  services or legal requirements change. Updated terms
-                  will be published on this page.
+                  We may update these Terms & Conditions when our services or
+                  legal requirements change. Updated terms will be published on
+                  this page.
                 </p>
               </div>
 
@@ -146,8 +144,8 @@ function Terms() {
                   9. Contact Us
                 </h2>
                 <p className="mt-3 text-sm leading-8 text-[#777064]">
-                  If you have questions about these terms, please
-                  contact our team.
+                  If you have questions about these terms, please contact our
+                  team.
                 </p>
                 <Link
                   to="/contact"
@@ -160,9 +158,9 @@ function Terms() {
 
             <div className="mt-12 border-t border-[#e9e3d9] pt-6">
               <p className="text-xs leading-6 text-[#999084]">
-                This is an initial website terms template. Have it
-                reviewed and adapted to your actual business practices
-                and applicable UK consumer law before launch.
+                This is an initial website terms template. Have it reviewed and
+                adapted to your actual business practices and applicable UK
+                consumer law before launch.
               </p>
             </div>
           </div>
