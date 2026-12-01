@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { FiHeart, FiShoppingBag, FiTrash2 } from "react-icons/fi";
 
@@ -12,8 +11,7 @@ import { useCart } from "../context/CartContext";
 import "./Wishlist.css";
 
 function Wishlist() {
-  const { wishlistItems, removeFromWishlist, clearWishlist } =
-    useWishlist();
+  const { wishlistItems, removeFromWishlist, clearWishlist } = useWishlist();
 
   const { addToCart } = useCart();
 
@@ -28,8 +26,8 @@ function Wishlist() {
             <span>YOUR FAVOURITES</span>
             <h1>My Wishlist</h1>
             <p>
-              Keep your favourite furniture pieces together and find
-              something perfect for your home.
+              Keep your favourite furniture pieces together and find something
+              perfect for your home.
             </p>
           </div>
 
@@ -42,8 +40,8 @@ function Wishlist() {
               <h2>Your wishlist is empty</h2>
 
               <p>
-                You haven't saved any products yet. Explore our collection
-                and save your favourites here.
+                You haven't saved any products yet. Explore our collection and
+                save your favourites here.
               </p>
 
               <Link to="/shop" className="wishlist-shop-btn">
@@ -71,10 +69,7 @@ function Wishlist() {
                       to={`/product/${product.id}`}
                       className="wishlist-image-link"
                     >
-                      <img
-                        src={product.image}
-                        alt={product.name}
-                      />
+                      <img src={product.image} alt={product.name} />
                     </Link>
 
                     <button
@@ -101,9 +96,7 @@ function Wishlist() {
                         <span>£{product.price.toFixed(2)}</span>
 
                         {product.oldPrice && (
-                          <del>
-                            £{product.oldPrice.toFixed(2)}
-                          </del>
+                          <del>£{product.oldPrice.toFixed(2)}</del>
                         )}
                       </div>
 
