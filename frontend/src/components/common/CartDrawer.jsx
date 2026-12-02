@@ -1,23 +1,12 @@
-
 import { Link } from "react-router-dom";
-import {
-  FiX,
-  FiCheck,
-  FiShoppingBag,
-  FiArrowRight,
-} from "react-icons/fi";
+import { FiX, FiCheck, FiShoppingBag, FiArrowRight } from "react-icons/fi";
 
 import { useCart } from "../../context/CartContext";
 import products from "../../data/products";
 
 function CartDrawer() {
-  const {
-    cartItems,
-    cartCount,
-    cartPopupProduct,
-    closeCartPopup,
-    addToCart,
-  } = useCart();
+  const { cartItems, cartCount, cartPopupProduct, closeCartPopup, addToCart } =
+    useCart();
 
   if (!cartPopupProduct) {
     return null;
@@ -32,12 +21,11 @@ function CartDrawer() {
     })
     .slice(0, 3);
 
-  const formatPrice = (price) =>
-    `£${Number(price || 0).toFixed(2)}`;
+  const formatPrice = (price) => `£${Number(price || 0).toFixed(2)}`;
 
   const subtotal = cartItems.reduce(
     (total, item) => total + item.price * item.quantity,
-    0
+    0,
   );
 
   const selectedOptions = cartPopupProduct.selectedOptions || {};
@@ -54,7 +42,6 @@ function CartDrawer() {
 
       {/* Drawer */}
       <aside className="absolute right-0 top-0 flex h-full w-full max-w-[480px] flex-col bg-[#FAF8F4] shadow-2xl sm:w-[480px]">
-
         {/* Header */}
         <div className="flex items-center justify-between border-b border-[#E9E3D9] px-6 py-5">
           <div className="flex items-center gap-3">
@@ -84,7 +71,6 @@ function CartDrawer() {
 
         {/* Drawer Content */}
         <div className="flex-1 overflow-y-auto px-6 py-6">
-
           <p className="mb-5 text-sm leading-6 text-[#514B40]">
             <span className="font-semibold text-[#29251F]">
               {cartPopupProduct.name}
@@ -235,13 +221,10 @@ function CartDrawer() {
 
         {/* Bottom Summary */}
         <div className="border-t border-[#E9E3D9] bg-[#FAF8F4] px-6 py-5">
-
           <div className="mb-5 space-y-3">
             <div className="flex items-center justify-between text-sm text-[#514B40]">
               <span>Items in your bag</span>
-              <span className="font-semibold text-[#29251F]">
-                {cartCount}
-              </span>
+              <span className="font-semibold text-[#29251F]">{cartCount}</span>
             </div>
 
             <div className="flex items-center justify-between border-t border-[#E9E3D9] pt-3">
