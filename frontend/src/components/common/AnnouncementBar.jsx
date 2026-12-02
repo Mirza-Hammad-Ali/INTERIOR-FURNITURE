@@ -1,4 +1,3 @@
-
 import "./AnnouncementBar.css";
 
 function AnnouncementBar() {
