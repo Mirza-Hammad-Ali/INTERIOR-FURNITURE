@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 import {
@@ -23,14 +22,20 @@ function Footer() {
             </Link>
 
             <p>
-              Bringing comfort, elegance and timeless furniture designs
-              into homes across the United Kingdom.
+              Bringing comfort, elegance and timeless furniture designs into
+              homes across the United Kingdom.
             </p>
 
             <div className="footer-socials">
-              <a href="#" aria-label="Facebook"><FiFacebook /></a>
-              <a href="#" aria-label="Instagram"><FiInstagram /></a>
-              <a href="#" aria-label="Twitter"><FiTwitter /></a>
+              <a href="#" aria-label="Facebook">
+                <FiFacebook />
+              </a>
+              <a href="#" aria-label="Instagram">
+                <FiInstagram />
+              </a>
+              <a href="#" aria-label="Twitter">
+                <FiTwitter />
+              </a>
             </div>
           </div>
 
@@ -82,7 +87,8 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} INTERIOR FURNITURE UK. All Rights Reserved.
+            © {new Date().getFullYear()} INTERIOR FURNITURE UK. All Rights
+            Reserved.
           </p>
 
           <div className="footer-bottom-links">
