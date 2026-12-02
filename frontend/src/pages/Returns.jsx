@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import {
   FiArrowLeft,
@@ -52,8 +51,8 @@ function Returns() {
         </h1>
 
         <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/70">
-          Your satisfaction matters to us. Find out how to contact us
-          about returns, cancellations and refunds.
+          Your satisfaction matters to us. Find out how to contact us about
+          returns, cancellations and refunds.
         </p>
       </section>
 
@@ -75,16 +74,15 @@ function Returns() {
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#777064]">
-              At INTERIOR FURNITURE UK, we want you to feel confident
-              when shopping with us. If you have a problem with your
-              order or wish to discuss a return, please contact our
-              customer support team.
+              At INTERIOR FURNITURE UK, we want you to feel confident when
+              shopping with us. If you have a problem with your order or wish to
+              discuss a return, please contact our customer support team.
             </p>
 
             <p className="mt-4 text-sm leading-8 text-[#777064]">
-              Return and refund requests will be handled in line with
-              applicable UK consumer protection laws and the circumstances
-              of your purchase.
+              Return and refund requests will be handled in line with applicable
+              UK consumer protection laws and the circumstances of your
+              purchase.
             </p>
           </div>
 
@@ -134,20 +132,19 @@ function Returns() {
             <ul className="mt-6 space-y-4 text-sm leading-7 text-[#777064]">
               <li className="flex gap-3">
                 <FiCheckCircle className="mt-1 shrink-0 text-[#a17c50]" />
-                Keep your order details and any relevant purchase
-                information available.
+                Keep your order details and any relevant purchase information
+                available.
               </li>
 
               <li className="flex gap-3">
                 <FiCheckCircle className="mt-1 shrink-0 text-[#a17c50]" />
-                Contact us as soon as possible if an item arrives damaged
-                or incorrect.
+                Contact us as soon as possible if an item arrives damaged or
+                incorrect.
               </li>
 
               <li className="flex gap-3">
                 <FiCheckCircle className="mt-1 shrink-0 text-[#a17c50]" />
-                Please wait for return instructions before sending an
-                item back.
+                Please wait for return instructions before sending an item back.
               </li>
 
               <li className="flex gap-3">
@@ -169,8 +166,8 @@ function Returns() {
             </h2>
 
             <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[#777064]">
-              Contact our team with your order details and we will
-              help you understand the next steps.
+              Contact our team with your order details and we will help you
+              understand the next steps.
             </p>
 
             <Link
@@ -182,10 +179,9 @@ function Returns() {
           </div>
 
           <p className="mt-8 text-xs leading-6 text-[#999084]">
-            This is an initial returns information template. Before
-            launching your store, replace it with a complete policy
-            reflecting your actual business procedures and applicable
-            UK consumer law.
+            This is an initial returns information template. Before launching
+            your store, replace it with a complete policy reflecting your actual
+            business procedures and applicable UK consumer law.
           </p>
         </div>
       </section>
