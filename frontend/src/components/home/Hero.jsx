@@ -1,13 +1,10 @@
-
 import "./Hero.css";
 
 function Hero() {
   return (
     <section className="hero-section" id="home">
       <div className="hero-content">
-        <span className="hero-eyebrow">
-          ELEVATE YOUR LIVING SPACE
-        </span>
+        <span className="hero-eyebrow">ELEVATE YOUR LIVING SPACE</span>
 
         <h1>
           Furniture That
@@ -18,9 +15,8 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          Discover beautifully crafted furniture designed
-          to bring comfort, character and timeless elegance
-          into every corner of your home.
+          Discover beautifully crafted furniture designed to bring comfort,
+          character and timeless elegance into every corner of your home.
         </p>
 
         <div className="hero-buttons">
