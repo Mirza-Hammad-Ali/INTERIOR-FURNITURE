@@ -1,10 +1,4 @@
-
-import {
-  FiTruck,
-  FiShield,
-  FiHeart,
-  FiHeadphones,
-} from "react-icons/fi";
+import { FiTruck, FiShield, FiHeart, FiHeadphones } from "react-icons/fi";
 
 import "./WhyChooseUs.css";
 
@@ -43,8 +37,8 @@ function WhyChooseUs() {
           <span>THE INTERIOR DIFFERENCE</span>
           <h2>Why Choose Us</h2>
           <p>
-            More than furniture, we bring comfort, quality and thoughtful
-            design into your home.
+            More than furniture, we bring comfort, quality and thoughtful design
+            into your home.
           </p>
         </div>
 
