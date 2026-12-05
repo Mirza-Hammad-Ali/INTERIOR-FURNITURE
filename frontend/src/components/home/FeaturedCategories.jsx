@@ -12,7 +12,7 @@ const categories = [
   {
     id: 2,
     name: "Wardrobes",
-    descriptio: "Elegant storage solutions",
+    description: "Elegant storage solutions",
     image:
       "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=900&q=85",
   },
