@@ -1,4 +1,3 @@
-
 import { FiStar, FiMessageSquare } from "react-icons/fi";
 import "./Testimonials.css";
 
@@ -39,9 +38,7 @@ function Testimonials() {
         <div className="testimonials-heading">
           <span>WHAT OUR CUSTOMERS SAY</span>
           <h2>Stories From Our Customers</h2>
-          <p>
-            We believe a beautiful home begins with furniture you love.
-          </p>
+          <p>We believe a beautiful home begins with furniture you love.</p>
         </div>
 
         <div className="testimonials-grid">
