@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { FiArrowRight, FiMail } from "react-icons/fi";
 import "./Newsletter.css";
