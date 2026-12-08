@@ -1,4 +1,3 @@
-
 import "./PromoBanner.css";
 
 function PromoBanner() {
@@ -14,8 +13,8 @@ function PromoBanner() {
         </h2>
 
         <p>
-          Discover beautifully crafted furniture that brings comfort,
-          elegance and character to every corner of your home.
+          Discover beautifully crafted furniture that brings comfort, elegance
+          and character to every corner of your home.
         </p>
 
         <a href="/shop" className="promo-banner-btn">
