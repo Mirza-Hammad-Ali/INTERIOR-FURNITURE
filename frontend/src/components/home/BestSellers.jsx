@@ -122,6 +122,7 @@ function BestSellers() {
                     Add to Cart
                   </button>
                 </div>
+                
                 <div className="best-seller-info">
                   <span className="best-seller-category">
                     {product.category}
