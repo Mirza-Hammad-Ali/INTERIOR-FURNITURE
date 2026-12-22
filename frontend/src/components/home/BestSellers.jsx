@@ -119,7 +119,7 @@ function BestSellers() {
                       addToCart(product);
                     }}
                   >
-                    Add to Cart
+                    Add Cart
                   </button>
                 </div>
 
