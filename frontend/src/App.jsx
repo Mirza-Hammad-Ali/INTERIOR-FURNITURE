@@ -6,7 +6,6 @@ import { WishlistProvider } from "./context/WishlistContext";
 import AnnouncementBar from "./components/common/AnnouncementBar";
 import Navbar from "./components/common/Navbar";
 import CartDrawer from "./components/common/CartDrawer";
-
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";
 import ProductDetails from "./pages/ProductDetails";
