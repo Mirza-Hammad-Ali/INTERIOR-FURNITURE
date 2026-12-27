@@ -1,4 +1,3 @@
-
 import Footer from "../components/common/Footer";
 import BestSellers from "../components/home/BestSellers";
 import FeaturedCategories from "../components/home/FeaturedCategories";
